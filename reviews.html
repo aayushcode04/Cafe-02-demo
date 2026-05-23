@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Grind | Reviews</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><i class="fas fa-sun"></i> Sunrise Grind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Your Voice, Our Joy</h1>
+    <div class="avg-box">
+      <span class="avg-rating" id="avgRating">0.0</span> / 5 ★
+      <p id="totalReviews">0 reviews</p>
+    </div>
+
+    <div id="reviewsContainer" class="review-list"></div>
+
+    <div class="review-form">
+      <h3>Share your sunrise moment ✨</h3>
+      <form id="reviewFormElement">
+        <div class="form-group">
+          <input type="text" id="reviewName" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <div class="rating-select">
+            <span>Your rating:</span>
+            <div class="star-rating">
+              <i class="far fa-star" data-val="1"></i>
+              <i class="far fa-star" data-val="2"></i>
+              <i class="far fa-star" data-val="3"></i>
+              <i class="far fa-star" data-val="4"></i>
+              <i class="far fa-star" data-val="5"></i>
+            </div>
+            <input type="hidden" id="selectedRating" value="0">
+          </div>
+        </div>
+        <div class="form-group">
+          <textarea id="reviewComment" rows="2" placeholder="What did you love?" required></textarea>
+        </div>
+        <button type="submit" class="btn">Post review <i class="fas fa-mug-hot"></i></button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Sunrise Grind — Where mornings shine brighter ☀️</p>
+    <div class="social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

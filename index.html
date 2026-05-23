@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Brew | Dark Coffee Den</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><i class="fas fa-moon"></i> Midnight Brew</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section style="text-align: center; padding: 4rem 1rem 5rem;">
+      <h1 class="page-title">Dark roast. Deep vibes.</h1>
+      <p class="section-subtitle" style="max-width: 700px; margin: 0 auto 2rem auto;">Handcrafted espresso • Vinyl nights • Hidden lounge</p>
+      <a href="menu.html" class="btn">Explore the dark side <i class="fas fa-chevron-right"></i></a>
+    </section>
+
+    <!-- Featured drinks -->
+    <section>
+      <h2 class="page-title" style="font-size: 2rem;">Midnight signatures</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=300&fit=crop" alt="Cold coffee"></div>
+          <div class="card-body"><h3>Black Velvet Cold Brew</h3><p>Smoked cocoa + oat milk</p><div class="price">$6.2</div></div>
+        </div>
+        <div class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Iced latte"></div>
+          <div class="card-body"><h3>Midnight Caramel Latte</h3><p>Salted caramel, double shot</p><div class="price">$5.9</div></div>
+        </div>
+        <div class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&h=300&fit=crop" alt="Espresso"></div>
+          <div class="card-body"><h3>Dark Affogato</h3><p>Vanilla bean + espresso</p><div class="price">$7.5</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmosphere gallery (4 images) -->
+    <section style="margin: 4rem 0;">
+      <h2 class="page-title" style="font-size: 2rem;">The Den – Where shadows meet flavor</h2>
+      <div class="grid">
+        <div class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=250&fit=crop" alt="Interior"></div><div class="card-body"><p>Soft lighting, deep seats</p></div></div>
+        <div class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=250&fit=crop" alt="Barista"></div><div class="card-body"><p>Skilled roasters</p></div></div>
+        <div class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=250&fit=crop" alt="Night vibe"></div><div class="card-body"><p>Open mic nights</p></div></div>
+        <div class="card"><div class="card-img"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=400&h=250&fit=crop" alt="Coffee art"></div><div class="card-body"><p>Latte art sessions</p></div></div>
+      </div>
+    </section>
+
+    <!-- Quote + Testimonial teaser -->
+    <div style="background: #1E1814; border-radius: 48px; padding: 2.5rem; text-align: center; margin: 2rem 0;">
+      <i class="fas fa-quote-left" style="font-size: 2rem; color: #E38B4B;"></i>
+      <p style="font-size: 1.3rem; font-style: italic; max-width: 800px; margin: 1rem auto;">"The darkest roasts yield the brightest conversations."</p>
+      <p>— Midnight Brew philosophy</p>
+      <a href="reviews.html" class="btn btn-outline" style="margin-top: 1rem;">Read real reviews</a>
+    </div>
+
+    <!-- Upcoming events -->
+    <section>
+      <h2 class="page-title" style="font-size: 2rem;">Next in the den</h2>
+      <div class="grid">
+        <div class="card"><div class="card-body"><i class="fas fa-music" style="font-size: 2rem; color:#E38B4B;"></i><h3>Jazz Night</h3><p>Every Thursday – 8pm</p><p>Live trio + dark rum cold brew</p></div></div>
+        <div class="card"><div class="card-body"><i class="fas fa-microphone-alt" style="font-size: 2rem; color:#E38B4B;"></i><h3>Poetry Slam</h3><p>First Friday of month</p><p>Open sign-up, free coffee for readers</p></div></div>
+        <div class="card"><div class="card-body"><i class="fas fa-wine-bottle" style="font-size: 2rem; color:#E38B4B;"></i><h3>Barrel Tasting</h3><p>March 25th – limited seats</p><p>Aged cold brew & bourbon barrel coffee</p></div></div>
+      </div>
+    </section>
+
+    <!-- Newsletter signup (extra scroll) -->
+    <div style="background: #231F1B; border-radius: 48px; padding: 2rem; text-align: center; margin-top: 3rem;">
+      <h3>Get midnight stories</h3>
+      <p style="margin-bottom: 1rem;">Exclusive roast drops & vinyl night invites.</p>
+      <form onsubmit="alert('Demo: you would subscribe!'); return false;" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <input type="email" placeholder="Your email" style="width: 250px;">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Midnight Brew — Dark espresso & darker atmosphere</p>
+    <div class="social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

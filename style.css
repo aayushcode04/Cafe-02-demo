@@ -1,0 +1,261 @@
+/* style.css - Dark Brown Elegant Theme (Fully expanded) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', system-ui, 'Segoe UI', sans-serif;
+  background: #17120E;
+  color: #EADBCE;
+  line-height: 1.5;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Quicksand', 'Poppins', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+header {
+  background: #0E0B09E6;
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #3E2C21;
+}
+
+nav {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #E38B4B;
+}
+.logo i {
+  color: #E38B4B;
+  margin-right: 8px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #EADBCE;
+  font-weight: 500;
+  transition: 0.2s;
+  font-size: 1rem;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: #E38B4B;
+}
+
+main {
+  min-height: 70vh;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 2rem 4rem;
+}
+
+.page-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #E38B4B;
+  font-weight: 700;
+}
+.section-subtitle {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  color: #C6AD93;
+}
+
+.btn {
+  display: inline-block;
+  background: #E38B4B;
+  color: #17120E;
+  padding: 0.7rem 1.8rem;
+  border-radius: 40px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.btn-outline {
+  background: transparent;
+  border: 2px solid #E38B4B;
+  color: #E38B4B;
+}
+.btn-outline:hover {
+  background: #E38B4B;
+  color: #17120E;
+}
+.btn:hover {
+  background: #C56F34;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(227,139,75,0.3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.card {
+  background: #231F1B;
+  border-radius: 28px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #3E2C21;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -12px rgba(0,0,0,0.5);
+}
+.card-img {
+  height: 200px;
+  overflow: hidden;
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-body {
+  padding: 1.4rem;
+}
+.card-body h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+  color: #F0D5B0;
+}
+.price {
+  font-weight: 700;
+  color: #E38B4B;
+  font-size: 1.2rem;
+  margin-top: 0.6rem;
+}
+
+.review-list {
+  margin: 2rem 0;
+}
+.review-item {
+  background: #231F1B;
+  padding: 1.2rem;
+  border-radius: 28px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid #3E2C21;
+}
+.review-stars i {
+  color: #E38B4B;
+}
+.delete-review {
+  background: none;
+  border: none;
+  color: #B57C4A;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+.avg-box {
+  background: #1E1814;
+  border-radius: 40px;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  border: 1px solid #3E2C21;
+}
+.avg-rating {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #E38B4B;
+}
+
+.review-form {
+  background: #1E1814;
+  border-radius: 36px;
+  padding: 2rem;
+  margin-top: 2rem;
+  border: 1px solid #3E2C21;
+}
+.form-group {
+  margin-bottom: 1.2rem;
+}
+input, textarea {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 60px;
+  border: 1px solid #3E2C21;
+  background: #2C241E;
+  color: #EADBCE;
+  font-family: inherit;
+  outline: none;
+}
+textarea {
+  border-radius: 24px;
+  resize: vertical;
+}
+.rating-select {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.star-rating i {
+  color: #594C40;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: 0.1s;
+}
+.star-rating i.selected, .star-rating i.hover {
+  color: #E38B4B;
+}
+
+footer {
+  background: #0E0B09;
+  color: #A18D78;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+  border-top: 1px solid #3E2C21;
+}
+.social a {
+  color: #C28554;
+  margin: 0 12px;
+  font-size: 1.4rem;
+  transition: 0.2s;
+}
+.social a:hover {
+  color: #E38B4B;
+}
+
+@media (max-width: 780px) {
+  .nav-links {
+    gap: 1rem;
+  }
+  .page-title {
+    font-size: 2rem;
+  }
+  main {
+    padding: 1.5rem;
+  }
+}

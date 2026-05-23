@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Brew | Find the den</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><i class="fas fa-moon"></i> Midnight Brew</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Find the den</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem; margin-bottom: 3rem;">
+      <div style="flex: 1; background: #1E1814; border-radius: 32px; padding: 2rem;">
+        <h2 style="color:#E38B4B;">Visit us</h2>
+        <p><i class="fas fa-map-marker-alt"></i> 13 Crypt Street, Old Town, NY 10013</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (212) 555 0999</p>
+        <p><i class="fas fa-envelope"></i> dark@midnightbrew.com</p>
+        <hr style="margin: 1rem 0; border-color: #3E2C21;">
+        <p><i class="fas fa-clock"></i> <strong>Hours</strong><br>Mon–Thu: 7am – 12am<br>Fri–Sat: 7am – 2am<br>Sun: 8am – 10pm</p>
+        <button class="btn" style="margin-top: 1rem;" onclick="alert('Reservation demo — perfect for showing clients')">Reserve a dark corner</button>
+      </div>
+      <div style="flex: 1; background: #1E1814; border-radius: 32px; padding: 1rem; text-align: center;">
+        <i class="fas fa-map" style="font-size: 3rem; color:#E38B4B;"></i>
+        <p style="margin-top: 1rem;">📍 <strong>Google Maps preview</strong></p>
+        <div style="background: #0E0B09; height: 200px; border-radius: 24px; display: flex; align-items: center; justify-content: center; color:#B57C4A;">🗺️ [Interactive map placeholder]</div>
+        <p style="margin-top: 1rem;">Nearby subway: Canal St (N/Q/R/W)</p>
+      </div>
+    </div>
+
+    <!-- contact form demo -->
+    <div style="background: #231F1B; border-radius: 36px; padding: 2rem; max-width: 700px; margin: 0 auto;">
+      <h3>Send us a midnight message</h3>
+      <form onsubmit="alert('Demo message sent — thank you!'); return false;">
+        <div class="form-group"><input type="text" placeholder="Your name" required></div>
+        <div class="form-group"><input type="email" placeholder="Email address" required></div>
+        <div class="form-group"><textarea rows="3" placeholder="Ask about private events, collaborations, or just say hi..."></textarea></div>
+        <button class="btn" type="submit">Send <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+
+    <!-- extra: upcoming holiday hours -->
+    <div style="margin-top: 3rem; text-align: center;">
+      <i class="fas fa-moon" style="font-size: 2rem; color:#E38B4B;"></i>
+      <p>Holiday note: Open 8am – 4pm on Christmas Eve, closed Christmas Day.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Midnight Brew — Dark espresso & darker atmosphere</p>
+    <div class="social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

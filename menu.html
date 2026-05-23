@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunrise Grind | Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><i class="fas fa-sun"></i> Sunrise Grind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Our Fresh Menu</h1>
+    <div class="grid" id="menuGrid"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 Sunrise Grind — Where mornings shine brighter ☀️</p>
+    <div class="social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+  </footer>
+  <script>
+    const menuItems = [
+      { name: "Iced Cold Coffee", desc: "Smooth & bold, cold brewed", price: "$4.9", img: "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=300&fit=crop" },
+      { name: "Golden Turmeric Latte", desc: "With oat milk & honey", price: "$5.2", img: "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&h=300&fit=crop" },
+      { name: "Avocado Toast", desc: "Sourdough, chili flakes, lime", price: "$7.8", img: "https://images.unsplash.com/photo-1525351486363-ef6f48f8ce7c?w=400&h=300&fit=crop" },
+      { name: "Berry Smoothie Bowl", desc: "Acai, granola, fresh fruits", price: "$8.5", img: "https://images.unsplash.com/photo-1553532434-5ab5b6b84993?w=400&h=300&fit=crop" },
+      { name: "Hazelnut Mocha", desc: "Rich chocolate & hazelnut", price: "$5.5", img: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" },
+      { name: "Morning Bun", desc: "Cinnamon orange glaze", price: "$3.5", img: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop" }
+    ];
+    function loadMenu() {
+      const container = document.getElementById('menuGrid');
+      container.innerHTML = menuItems.map(item => `
+        <div class="card">
+          <div class="card-img"><img src="${item.img}" alt="${item.name}" loading="lazy"></div>
+          <div class="card-body">
+            <h3>${item.name}</h3>
+            <p>${item.desc}</p>
+            <div class="price">${item.price}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+    loadMenu();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
